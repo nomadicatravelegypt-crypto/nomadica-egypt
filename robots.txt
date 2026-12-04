@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nomadicatravelegypt-crypto.github.io/nomadica-egypt/sitemap.xml
